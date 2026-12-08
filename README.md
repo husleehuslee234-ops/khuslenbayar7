@@ -1,0 +1,2 @@
+# khuslenbayar7
+https://claude.ai/artifact/9wMs5LvKDDXfRKwj5pjkAY?fbclid=IwY2xjawWEifZleHRuA2FlbQIxMABwZG9mBXNydGMGYXBwX2lkEDIyMjAzOTE3ODgyMDA4OTIAAR9CNBBgfrDs7cae8PJdsHMV39QHWNR14gIUGKJ3cMgi4IA1fJe5xy46j2lLTg_aem_E9v6sEawmU5eQ7lFOQnhMw
